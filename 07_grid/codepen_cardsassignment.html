@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            line-height: 1.6;
+            background-color: #f0f0f0;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        h1{
+            font-weight: bolder;
+            color: black;
+            
+        }
+        h2{
+            color: #444;
+            font-weight: 600;
+            font-size: 18px;
+            margin:5px 0;
+        }
+        h3{
+          font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .container {
+       display: grid;
+       grid-template-columns: repeat(Auto-Fit,Minmax(300px,1fr));
+      
+        gap: 20px;
+        
+        padding: 20px;
+       
+      
+         
+      /* justify-content: center;
+       align-items: center;*/
+      }
+      .product{
+        border: 1px solid #ddd;
+        margin: 10px;
+        padding: 15px;
+        border-radius: 12px;
+        background-color: #fff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        width: 300px;
+        transition: transform 0.3 ease;
+      }
+
+      .product:hover{
+        transform: scale(1.02);
+      }
+      /*.image{
+        width: 250px;
+        height: 250px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color:white;
+        padding: 10px;
+        
+      }*/
+      .image img{
+      max-width: 100%;
+      max-height: 100%;
+        object-fit: contain;
+        
+        display: block;
+        
+      }
+      .cart{
+        border: none;
+        border-radius: 5px;
+        background-color: #fcab29;
+        color: black;
+        padding: 5px 15px;
+        cursor: pointer;
+         margin-bottom: 0.5rem;
+      }
+      .buy{
+        border: none;
+         border-radius: 5px;
+        background-color: #faff00;
+        color: black;
+        padding: 5px 15px;
+        cursor: pointer;
+       
+      }
+      .cart:hover{
+        background-color: #e89c00;
+        border: 1px solid white;
+        font: bolder;
+      }
+      .buy:hover{
+        background-color: #d6e000;
+        border: 1px solid white;
+        font: bolder;
+      }
+      button[type="button"]{
+        display: flex;
+        flex-direction: column;
+        width: 100px;
+      }
+    </style>
+</head>
+ <body>
+        <h1 class="title-shop">SHOP</h1>
+        <div class="container">
+            <div class="product">
+                <div class="image">
+                    <img src="C:\Users\user\OneDrive\画像\Screenshots\Screenshot 2025-07-29 080929.png" alt="shoe1">
+                </div>
+                <h2>PUMA</h2>
+                <h3>SkateCat Drift Sneakers For Men  (White,8)</h3>
+                <button type="button" class="cart">Add to cart</button>
+                <button type="button" class="buy">Buy Now</button>
+            </div>
+
+            <div class="product">
+                <div class="image">
+                    <img src="C:\Users\user\OneDrive\画像\Screenshots\Screenshot 2025-07-29 085521.png" alt="shoe1">
+                </div>
+                <h2>PUMA</h2>
+                <h3>SkateCat Drift Sneakers For Men  (White,8)</h3>
+                <button type="button" class="cart">Add to cart</button>
+                <button type="button" class="buy">Buy Now</button>
+            </div>
+
+            <div class="product">
+                <div class="image">
+                    <img src="C:\Users\user\OneDrive\画像\Screenshots\Screenshot 2025-07-29 085554.png" alt="shoe1">
+                </div>
+                <h2>PUMA</h2>
+                <h3>SkateCat Drift Sneakers For Men  (White,8)</h3>
+                <button type="button"   class="cart">Add to cart</button>
+                <button type="button" class="buy">Buy Now</button>
+            </div>
+
+            <div class="product">
+                <div class="image">
+                    <img src="C:\Users\user\OneDrive\画像\Screenshots\Screenshot 2025-07-29 085635.png" alt="shoe1">
+                </div>
+                <h2>PUMA</h2>
+                <h3>SkateCat Drift Sneakers For Men  (White,8)</h3>
+                <button type="button"  class="cart">Add to cart</button>
+                <button type="button" class="buy">Buy Now</button>
+            </div>
+            </div>
+        
+</body>
+
+    
+
+</html>
